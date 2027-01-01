@@ -37,7 +37,7 @@ jobs:
           sparse-checkout-cone-mode: true
 
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877
-      - uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866
+      - uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d
         with:
           name: iliyankostov9-portfolio-dev
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
@@ -85,7 +85,7 @@ jobs:
           fail-on-cache-miss: true
 
       - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877
-      - uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866
+      - uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d
         with:
           name: iliyankostov9-portfolio-dev
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
