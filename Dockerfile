@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 ARG DOCKER_USER=portfolio
 RUN addgroup -s ${DOCKER_USER} && adduser -S ${DOCKER_USER} -G ${DOCKER_USER}
 
