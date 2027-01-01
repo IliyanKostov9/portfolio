@@ -35,7 +35,7 @@ license = {text = "GPL"}
 
 [dependency-groups]
 dev = [
-    "python-dotenv>=1.2.3",
+    "python-dotenv>=1.2.5",
 ]
 test = [
     "black>=26.10.1",
